@@ -1,6 +1,7 @@
 plugins {
     id 'com.android.application'
-}
+    id 'org.jetbrains.kotlin.android'
+}0
 
 android {
     namespace 'com.sergeant.organized'
