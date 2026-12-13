@@ -46,3 +46,6 @@ class MainActivity : Activity() {
         if (::webView.isInitialized && webView.canGoBack()) webView.goBack() else super.onBackPressed()
     }
 }
+00
+
+0
